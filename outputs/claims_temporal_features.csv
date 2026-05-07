@@ -1,0 +1,61 @@
+id,entity,relation,claim_value,claim_text,current_answer,answer_match,retrieval_score,temporal_keyword_count,has_explicit_year,has_date_phrase,has_recency_marker,has_past_tense_marker,time_sensitive_relation,claim_value_matches_current,label
+1,United Kingdom,head_of_government,Boris Johnson,"(United Kingdom, head_of_government, Boris Johnson)",Keir Starmer,false,1.263776,1,true,true,false,true,true,false,stale
+2,United Kingdom,head_of_state,Elizabeth II,"(United Kingdom, head_of_state, Elizabeth II)",Charles III,false,1.394410,0,true,false,false,false,true,false,stale
+3,United States,head_of_state,Joe Biden,"(United States, head_of_state, Joe Biden)",Donald J. Trump,false,1.303306,0,false,false,false,false,true,false,stale
+4,Canada,head_of_government,Justin Trudeau,"(Canada, head_of_government, Justin Trudeau)",Mark Carney,false,1.323011,0,false,false,false,true,true,false,stale
+5,Australia,head_of_government,Scott Morrison,"(Australia, head_of_government, Scott Morrison)",Anthony Albanese,false,1.280765,1,true,true,false,true,true,false,stale
+6,Brazil,head_of_state,Jair Bolsonaro,"(Brazil, head_of_state, Jair Bolsonaro)",Luiz Inacio Lula da Silva,false,1.363952,0,true,false,false,false,true,false,stale
+7,Argentina,head_of_state,Alberto Fernandez,"(Argentina, head_of_state, Alberto Fernandez)",Javier Milei,false,1.364792,0,false,false,false,false,true,false,stale
+8,Japan,head_of_government,Fumio Kishida,"(Japan, head_of_government, Fumio Kishida)",Sanae Takaichi,false,1.323011,0,false,false,false,true,true,false,stale
+9,New Zealand,head_of_government,Jacinda Ardern,"(New Zealand, head_of_government, Jacinda Ardern)",Christopher Luxon,false,1.374721,1,true,true,false,true,true,false,stale
+10,NATO,secretary_general,Jens Stoltenberg,"(NATO, secretary_general, Jens Stoltenberg)",Mark Rutte,false,1.542254,0,true,false,false,false,true,false,stale
+11,Germany,head_of_government,Olaf Scholz,"(Germany, head_of_government, Olaf Scholz)",Friedrich Merz,false,1.470485,0,false,false,false,false,true,false,stale
+12,Italy,head_of_government,Mario Draghi,"(Italy, head_of_government, Mario Draghi)",Giorgia Meloni,false,1.323011,0,false,false,false,true,true,false,stale
+13,Kenya,head_of_state,Uhuru Kenyatta,"(Kenya, head_of_state, Uhuru Kenyatta)",William Ruto,false,1.292713,1,true,true,false,true,true,false,stale
+14,X,chief_executive,Parag Agrawal,"(X, chief_executive, Parag Agrawal)",No publicly named standalone CEO after Linda Yaccarino stepped down,false,1.423090,0,true,false,false,false,true,false,stale
+15,FIFA Men's World Cup,sports_title_holder,France,"(FIFA Men's World Cup, sports_title_holder, France)",Argentina,false,1.684660,2,false,false,true,false,true,false,stale
+16,Apple,chief_executive,Tim Cook,"(Apple, chief_executive, Tim Cook)",Tim Cook,true,1.343715,0,false,false,false,true,true,true,not_stale
+17,Microsoft,chief_executive,Satya Nadella,"(Microsoft, chief_executive, Satya Nadella)",Satya Nadella,true,1.297769,1,true,true,false,true,true,true,not_stale
+18,Amazon,chief_executive,Andy Jassy,"(Amazon, chief_executive, Andy Jassy)",Andy Jassy,true,1.373643,0,true,false,false,false,true,true,not_stale
+19,Alphabet,chief_executive,Sundar Pichai,"(Alphabet, chief_executive, Sundar Pichai)",Sundar Pichai,true,1.374962,0,false,false,false,false,true,true,not_stale
+20,Meta Platforms,chief_executive,Mark Zuckerberg,"(Meta Platforms, chief_executive, Mark Zuckerberg)",Mark Zuckerberg,true,1.486415,0,false,false,false,true,true,true,not_stale
+21,Tesla,chief_executive,Elon Musk,"(Tesla, chief_executive, Elon Musk)",Elon Musk,true,1.297769,1,true,true,false,true,true,true,not_stale
+22,United Nations,secretary_general,Antonio Guterres,"(United Nations, secretary_general, Antonio Guterres)",Antonio Guterres,true,1.477912,0,true,false,false,false,true,true,not_stale
+23,France,head_of_state,Emmanuel Macron,"(France, head_of_state, Emmanuel Macron)",Emmanuel Macron,true,1.315254,0,false,false,false,false,true,true,not_stale
+24,Ukraine,head_of_state,Volodymyr Zelenskyy,"(Ukraine, head_of_state, Volodymyr Zelenskyy)",Volodymyr Zelenskyy,true,1.335608,0,false,false,false,true,true,true,not_stale
+25,European Commission,president,Ursula von der Leyen,"(European Commission, president, Ursula von der Leyen)",Ursula von der Leyen,true,1.358340,1,true,true,false,true,true,true,not_stale
+26,World Health Organization,director_general,Tedros Adhanom Ghebreyesus,"(World Health Organization, director_general, Tedros Adhanom Ghebreyesus)",Tedros Adhanom Ghebreyesus,true,1.482054,0,true,false,false,false,true,true,not_stale
+27,FIFA,president,Gianni Infantino,"(FIFA, president, Gianni Infantino)",Gianni Infantino,true,1.340324,0,false,false,false,false,true,true,not_stale
+28,United States Supreme Court,chief_justice,John Roberts,"(United States Supreme Court, chief_justice, John Roberts)",John Roberts,true,1.392398,0,false,false,false,true,true,true,not_stale
+29,South Africa,head_of_state,Cyril Ramaphosa,"(South Africa, head_of_state, Cyril Ramaphosa)",Cyril Ramaphosa,true,1.375070,1,true,true,false,true,true,true,not_stale
+30,Spain,head_of_state,Felipe VI,"(Spain, head_of_state, Felipe VI)",Felipe VI,true,1.465241,0,true,false,false,false,true,true,not_stale
+31,Netherlands,head_of_government,Mark Rutte,"(Netherlands, head_of_government, Mark Rutte)",Rob Jetten,false,1.304604,2,false,false,true,false,true,false,stale
+32,Singapore,head_of_government,Lee Hsien Loong,"(Singapore, head_of_government, Lee Hsien Loong)",Lawrence Wong,false,1.289989,2,false,false,true,true,true,false,stale
+33,Mexico,head_of_state,Andres Manuel Lopez Obrador,"(Mexico, head_of_state, Andres Manuel Lopez Obrador)",Claudia Sheinbaum,false,1.287047,2,true,true,true,true,true,false,stale
+34,Indonesia,head_of_state,Joko Widodo,"(Indonesia, head_of_state, Joko Widodo)",Prabowo Subianto,false,1.378752,1,true,false,true,false,true,false,stale
+35,Taiwan,head_of_state,Tsai Ing-wen,"(Taiwan, head_of_state, Tsai Ing-wen)",Lai Ching-te,false,1.349592,0,false,false,false,false,true,false,stale
+36,Finland,head_of_government,Sanna Marin,"(Finland, head_of_government, Sanna Marin)",Petteri Orpo,false,1.323011,0,false,false,false,true,true,false,stale
+37,Scotland,head_of_government,Nicola Sturgeon,"(Scotland, head_of_government, Nicola Sturgeon)",John Swinney,false,1.337107,1,true,true,false,true,true,false,stale
+38,YouTube,chief_executive,Susan Wojcicki,"(YouTube, chief_executive, Susan Wojcicki)",Neal Mohan,false,1.357453,2,true,false,true,false,true,false,stale
+39,The Walt Disney Company,chief_executive,Bob Chapek,"(The Walt Disney Company, chief_executive, Bob Chapek)",Bob Iger,false,1.336633,0,false,false,false,false,true,false,stale
+40,Starbucks,chief_executive,Kevin Johnson,"(Starbucks, chief_executive, Kevin Johnson)",Brian Niccol,false,1.362100,1,false,false,true,true,true,false,stale
+41,World Bank,president,David Malpass,"(World Bank, president, David Malpass)",Ajay Banga,false,1.296943,1,true,true,false,true,true,false,stale
+42,FIFA Women's World Cup,sports_title_holder,United States,"(FIFA Women's World Cup, sports_title_holder, United States)",Spain,false,1.693090,1,true,false,true,false,true,false,stale
+43,Summer Olympic Games,sports_title_holder,Tokyo,"(Summer Olympic Games, sports_title_holder, Tokyo)",Paris,false,1.700243,2,false,false,true,false,true,false,stale
+44,South Korea,head_of_state,Moon Jae-in,"(South Korea, head_of_state, Moon Jae-in)",Lee Jae Myung,false,1.401709,1,false,false,true,true,true,false,stale
+45,Malaysia,head_of_government,Ismail Sabri Yaakob,"(Malaysia, head_of_government, Ismail Sabri Yaakob)",Anwar Ibrahim,false,1.272257,1,true,true,false,true,true,false,stale
+46,India,head_of_government,Narendra Modi,"(India, head_of_government, Narendra Modi)",Narendra Modi,true,1.333390,2,true,false,true,false,true,true,not_stale
+47,China,head_of_state,Xi Jinping,"(China, head_of_state, Xi Jinping)",Xi Jinping,true,1.350182,2,false,false,true,false,true,true,not_stale
+48,Russia,head_of_state,Vladimir Putin,"(Russia, head_of_state, Vladimir Putin)",Vladimir Putin,true,1.323245,2,false,false,true,true,true,true,not_stale
+49,Nvidia,chief_executive,Jensen Huang,"(Nvidia, chief_executive, Jensen Huang)",Jensen Huang,true,1.310926,2,true,true,true,true,true,true,not_stale
+50,JPMorgan Chase,chief_executive,Jamie Dimon,"(JPMorgan Chase, chief_executive, Jamie Dimon)",Jamie Dimon,true,1.502249,1,true,false,true,false,true,true,not_stale
+51,Adobe,chief_executive,Shantanu Narayen,"(Adobe, chief_executive, Shantanu Narayen)",Shantanu Narayen,true,1.374962,0,false,false,false,false,true,true,not_stale
+52,AMD,chief_executive,Lisa Su,"(AMD, chief_executive, Lisa Su)",Lisa Su,true,1.343715,0,false,false,false,true,true,true,not_stale
+53,Dell Technologies,chief_executive,Michael Dell,"(Dell Technologies, chief_executive, Michael Dell)",Michael Dell,true,1.500658,1,true,true,false,true,true,true,not_stale
+54,Oracle,chief_executive,Safra Catz,"(Oracle, chief_executive, Safra Catz)",Safra Catz,true,1.373643,0,true,false,false,false,true,true,not_stale
+55,International Monetary Fund,director_general,Kristalina Georgieva,"(International Monetary Fund, director_general, Kristalina Georgieva)",Kristalina Georgieva,true,1.575306,0,false,false,false,false,true,true,not_stale
+56,European Central Bank,president,Christine Lagarde,"(European Central Bank, president, Christine Lagarde)",Christine Lagarde,true,1.436549,2,false,false,true,true,true,true,not_stale
+57,Bank of England,director_general,Andrew Bailey,"(Bank of England, director_general, Andrew Bailey)",Andrew Bailey,true,1.327171,3,true,true,true,true,true,true,not_stale
+58,International Atomic Energy Agency,director_general,Rafael Mariano Grossi,"(International Atomic Energy Agency, director_general, Rafael Mariano Grossi)",Rafael Mariano Grossi,true,1.570024,0,true,false,false,false,true,true,not_stale
+59,OECD,secretary_general,Mathias Cormann,"(OECD, secretary_general, Mathias Cormann)",Mathias Cormann,true,1.484536,0,false,false,false,false,true,true,not_stale
+60,World Trade Organization,director_general,Ngozi Okonjo-Iweala,"(World Trade Organization, director_general, Ngozi Okonjo-Iweala)",Ngozi Okonjo-Iweala,true,1.442339,0,false,false,false,true,true,true,not_stale

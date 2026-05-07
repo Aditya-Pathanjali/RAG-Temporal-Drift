@@ -1,0 +1,75 @@
+@RELATION rag_temporal_drift_staleness
+
+@ATTRIBUTE retrieval_score NUMERIC
+@ATTRIBUTE answer_mismatch {true,false}
+@ATTRIBUTE temporal_keyword_count NUMERIC
+@ATTRIBUTE has_explicit_year {true,false}
+@ATTRIBUTE has_date_phrase {true,false}
+@ATTRIBUTE has_recency_marker {true,false}
+@ATTRIBUTE has_past_tense_marker {true,false}
+@ATTRIBUTE time_sensitive_relation {true,false}
+@ATTRIBUTE verification_confidence NUMERIC
+@ATTRIBUTE staleness_score NUMERIC
+@ATTRIBUTE label {stale,not_stale}
+
+@DATA
+1.263776,true,1,true,true,false,true,true,0.95,0.9758,stale
+1.394410,true,0,true,false,false,false,true,0.95,0.9275,stale
+1.303306,true,0,false,false,false,false,true,0.95,0.8975,stale
+1.323011,true,0,false,false,false,true,true,0.95,0.9175,stale
+1.280765,true,1,true,true,false,true,true,0.95,0.9758,stale
+1.363952,true,0,true,false,false,false,true,0.95,0.9275,stale
+1.364792,true,0,false,false,false,false,true,0.95,0.8975,stale
+1.323011,true,0,false,false,false,true,true,0.95,0.9175,stale
+1.374721,true,1,true,true,false,true,true,0.95,0.9758,stale
+1.542254,true,0,true,false,false,false,true,0.95,0.9275,stale
+1.470485,true,0,false,false,false,false,true,0.95,0.8975,stale
+1.323011,true,0,false,false,false,true,true,0.95,0.9175,stale
+1.292713,true,1,true,true,false,true,true,0.95,0.9758,stale
+1.423090,true,0,true,false,false,false,true,0.95,0.9275,stale
+1.684660,true,2,false,false,true,false,true,0.95,0.9192,stale
+1.343715,false,0,false,false,false,true,true,0.95,0.2675,not_stale
+1.297769,false,1,true,true,false,true,true,0.95,0.3258,not_stale
+1.373643,false,0,true,false,false,false,true,0.95,0.2775,not_stale
+1.374962,false,0,false,false,false,false,true,0.95,0.2475,not_stale
+1.486415,false,0,false,false,false,true,true,0.95,0.2675,not_stale
+1.297769,false,1,true,true,false,true,true,0.95,0.3258,not_stale
+1.477912,false,0,true,false,false,false,true,0.95,0.2775,not_stale
+1.315254,false,0,false,false,false,false,true,0.95,0.2475,not_stale
+1.335608,false,0,false,false,false,true,true,0.95,0.2675,not_stale
+1.358340,false,1,true,true,false,true,true,0.95,0.3258,not_stale
+1.482054,false,0,true,false,false,false,true,0.95,0.2775,not_stale
+1.340324,false,0,false,false,false,false,true,0.95,0.2475,not_stale
+1.392398,false,0,false,false,false,true,true,0.95,0.2675,not_stale
+1.375070,false,1,true,true,false,true,true,0.95,0.3258,not_stale
+1.465241,false,0,true,false,false,false,true,0.95,0.2775,not_stale
+1.304604,true,2,false,false,true,false,true,0.95,0.9192,stale
+1.289989,true,2,false,false,true,true,true,0.95,0.9392,stale
+1.287047,true,2,true,true,true,true,true,0.95,0.9942,stale
+1.378752,true,1,true,false,true,false,true,0.95,0.9458,stale
+1.349592,true,0,false,false,false,false,true,0.95,0.8975,stale
+1.323011,true,0,false,false,false,true,true,0.95,0.9175,stale
+1.337107,true,1,true,true,false,true,true,0.95,0.9758,stale
+1.357453,true,2,true,false,true,false,true,0.95,0.9492,stale
+1.336633,true,0,false,false,false,false,true,0.95,0.8975,stale
+1.362100,true,1,false,false,true,true,true,0.95,0.9358,stale
+1.296943,true,1,true,true,false,true,true,0.95,0.9758,stale
+1.693090,true,1,true,false,true,false,true,0.95,0.9458,stale
+1.700243,true,2,false,false,true,false,true,0.95,0.9192,stale
+1.401709,true,1,false,false,true,true,true,0.95,0.9358,stale
+1.272257,true,1,true,true,false,true,true,0.95,0.9758,stale
+1.333390,false,2,true,false,true,false,true,0.95,0.2992,not_stale
+1.350182,false,2,false,false,true,false,true,0.95,0.2692,not_stale
+1.323245,false,2,false,false,true,true,true,0.95,0.2892,not_stale
+1.310926,false,2,true,true,true,true,true,0.95,0.3442,not_stale
+1.502249,false,1,true,false,true,false,true,0.95,0.2958,not_stale
+1.374962,false,0,false,false,false,false,true,0.95,0.2475,not_stale
+1.343715,false,0,false,false,false,true,true,0.95,0.2675,not_stale
+1.500658,false,1,true,true,false,true,true,0.95,0.3258,not_stale
+1.373643,false,0,true,false,false,false,true,0.95,0.2775,not_stale
+1.575306,false,0,false,false,false,false,true,0.95,0.2475,not_stale
+1.436549,false,2,false,false,true,true,true,0.95,0.2892,not_stale
+1.327171,false,3,true,true,true,true,true,0.95,0.3475,not_stale
+1.570024,false,0,true,false,false,false,true,0.95,0.2775,not_stale
+1.484536,false,0,false,false,false,false,true,0.95,0.2475,not_stale
+1.442339,false,0,false,false,false,true,true,0.95,0.2675,not_stale
