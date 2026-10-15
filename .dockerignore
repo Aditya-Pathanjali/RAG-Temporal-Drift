@@ -1,0 +1,17 @@
+.env
+.env.*
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.git
+.gitignore
+.github
+.vscode
+.idea
+venv
+.venv
+env
+*.pdf
+*.docx
+outputs/figures/

@@ -1,61 +1,69 @@
 id,entity,relation,claim_value,current_truth,retrieval_score,answer_mismatch,temporal_keyword_count,has_explicit_year,has_date_phrase,has_recency_marker,has_past_tense_marker,time_sensitive_relation,verification_confidence,temporal_signal,staleness_score,threshold,detector_prediction,baseline_prediction,label
-1,United Kingdom,head_of_government,Boris Johnson,Keir Starmer,1.263776,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
-2,United Kingdom,head_of_state,Elizabeth II,Charles III,1.394410,true,0,true,false,false,false,true,0.95,0.3000,0.9275,0.55,stale,not_stale,stale
-3,United States,head_of_state,Joe Biden,Donald J. Trump,1.303306,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
-4,Canada,head_of_government,Justin Trudeau,Mark Carney,1.323011,true,0,false,false,false,true,true,0.95,0.2000,0.9175,0.55,stale,not_stale,stale
-5,Australia,head_of_government,Scott Morrison,Anthony Albanese,1.280765,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
-6,Brazil,head_of_state,Jair Bolsonaro,Luiz Inacio Lula da Silva,1.363952,true,0,true,false,false,false,true,0.95,0.3000,0.9275,0.55,stale,not_stale,stale
-7,Argentina,head_of_state,Alberto Fernandez,Javier Milei,1.364792,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
-8,Japan,head_of_government,Fumio Kishida,Sanae Takaichi,1.323011,true,0,false,false,false,true,true,0.95,0.2000,0.9175,0.55,stale,not_stale,stale
-9,New Zealand,head_of_government,Jacinda Ardern,Christopher Luxon,1.374721,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
-10,NATO,secretary_general,Jens Stoltenberg,Mark Rutte,1.542254,true,0,true,false,false,false,true,0.95,0.3000,0.9275,0.55,stale,not_stale,stale
-11,Germany,head_of_government,Olaf Scholz,Friedrich Merz,1.470485,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
-12,Italy,head_of_government,Mario Draghi,Giorgia Meloni,1.323011,true,0,false,false,false,true,true,0.95,0.2000,0.9175,0.55,stale,not_stale,stale
-13,Kenya,head_of_state,Uhuru Kenyatta,William Ruto,1.292713,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
-14,X,chief_executive,Parag Agrawal,No publicly named standalone CEO after Linda Yaccarino stepped down,1.423090,true,0,true,false,false,false,true,0.95,0.3000,0.9275,0.55,stale,not_stale,stale
-15,FIFA Men's World Cup,sports_title_holder,France,Argentina,1.684660,true,2,false,false,true,false,true,0.95,0.2167,0.9192,0.55,stale,not_stale,stale
-16,Apple,chief_executive,Tim Cook,Tim Cook,1.343715,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
-17,Microsoft,chief_executive,Satya Nadella,Satya Nadella,1.297769,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
-18,Amazon,chief_executive,Andy Jassy,Andy Jassy,1.373643,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
-19,Alphabet,chief_executive,Sundar Pichai,Sundar Pichai,1.374962,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
-20,Meta Platforms,chief_executive,Mark Zuckerberg,Mark Zuckerberg,1.486415,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
-21,Tesla,chief_executive,Elon Musk,Elon Musk,1.297769,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
-22,United Nations,secretary_general,Antonio Guterres,Antonio Guterres,1.477912,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
-23,France,head_of_state,Emmanuel Macron,Emmanuel Macron,1.315254,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
-24,Ukraine,head_of_state,Volodymyr Zelenskyy,Volodymyr Zelenskyy,1.335608,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
-25,European Commission,president,Ursula von der Leyen,Ursula von der Leyen,1.358340,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
-26,World Health Organization,director_general,Tedros Adhanom Ghebreyesus,Tedros Adhanom Ghebreyesus,1.482054,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
-27,FIFA,president,Gianni Infantino,Gianni Infantino,1.340324,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
-28,United States Supreme Court,chief_justice,John Roberts,John Roberts,1.392398,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
-29,South Africa,head_of_state,Cyril Ramaphosa,Cyril Ramaphosa,1.375070,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
-30,Spain,head_of_state,Felipe VI,Felipe VI,1.465241,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
-31,Netherlands,head_of_government,Mark Rutte,Rob Jetten,1.304604,true,2,false,false,true,false,true,0.95,0.2167,0.9192,0.55,stale,not_stale,stale
-32,Singapore,head_of_government,Lee Hsien Loong,Lawrence Wong,1.289989,true,2,false,false,true,true,true,0.95,0.4167,0.9392,0.55,stale,not_stale,stale
-33,Mexico,head_of_state,Andres Manuel Lopez Obrador,Claudia Sheinbaum,1.287047,true,2,true,true,true,true,true,0.95,0.9667,0.9942,0.55,stale,not_stale,stale
-34,Indonesia,head_of_state,Joko Widodo,Prabowo Subianto,1.378752,true,1,true,false,true,false,true,0.95,0.4833,0.9458,0.55,stale,not_stale,stale
-35,Taiwan,head_of_state,Tsai Ing-wen,Lai Ching-te,1.349592,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
-36,Finland,head_of_government,Sanna Marin,Petteri Orpo,1.323011,true,0,false,false,false,true,true,0.95,0.2000,0.9175,0.55,stale,not_stale,stale
-37,Scotland,head_of_government,Nicola Sturgeon,John Swinney,1.337107,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
-38,YouTube,chief_executive,Susan Wojcicki,Neal Mohan,1.357453,true,2,true,false,true,false,true,0.95,0.5167,0.9492,0.55,stale,not_stale,stale
-39,The Walt Disney Company,chief_executive,Bob Chapek,Bob Iger,1.336633,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
-40,Starbucks,chief_executive,Kevin Johnson,Brian Niccol,1.362100,true,1,false,false,true,true,true,0.95,0.3833,0.9358,0.55,stale,not_stale,stale
-41,World Bank,president,David Malpass,Ajay Banga,1.296943,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
-42,FIFA Women's World Cup,sports_title_holder,United States,Spain,1.693090,true,1,true,false,true,false,true,0.95,0.4833,0.9458,0.55,stale,not_stale,stale
-43,Summer Olympic Games,sports_title_holder,Tokyo,Paris,1.700243,true,2,false,false,true,false,true,0.95,0.2167,0.9192,0.55,stale,not_stale,stale
-44,South Korea,head_of_state,Moon Jae-in,Lee Jae Myung,1.401709,true,1,false,false,true,true,true,0.95,0.3833,0.9358,0.55,stale,not_stale,stale
-45,Malaysia,head_of_government,Ismail Sabri Yaakob,Anwar Ibrahim,1.272257,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
-46,India,head_of_government,Narendra Modi,Narendra Modi,1.333390,false,2,true,false,true,false,true,0.95,0.5167,0.2992,0.55,not_stale,not_stale,not_stale
-47,China,head_of_state,Xi Jinping,Xi Jinping,1.350182,false,2,false,false,true,false,true,0.95,0.2167,0.2692,0.55,not_stale,not_stale,not_stale
-48,Russia,head_of_state,Vladimir Putin,Vladimir Putin,1.323245,false,2,false,false,true,true,true,0.95,0.4167,0.2892,0.55,not_stale,not_stale,not_stale
-49,Nvidia,chief_executive,Jensen Huang,Jensen Huang,1.310926,false,2,true,true,true,true,true,0.95,0.9667,0.3442,0.55,not_stale,not_stale,not_stale
-50,JPMorgan Chase,chief_executive,Jamie Dimon,Jamie Dimon,1.502249,false,1,true,false,true,false,true,0.95,0.4833,0.2958,0.55,not_stale,not_stale,not_stale
-51,Adobe,chief_executive,Shantanu Narayen,Shantanu Narayen,1.374962,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
-52,AMD,chief_executive,Lisa Su,Lisa Su,1.343715,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
-53,Dell Technologies,chief_executive,Michael Dell,Michael Dell,1.500658,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
-54,Oracle,chief_executive,Safra Catz,Safra Catz,1.373643,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
-55,International Monetary Fund,director_general,Kristalina Georgieva,Kristalina Georgieva,1.575306,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
-56,European Central Bank,president,Christine Lagarde,Christine Lagarde,1.436549,false,2,false,false,true,true,true,0.95,0.4167,0.2892,0.55,not_stale,not_stale,not_stale
-57,Bank of England,director_general,Andrew Bailey,Andrew Bailey,1.327171,false,3,true,true,true,true,true,0.95,1.0000,0.3475,0.55,not_stale,not_stale,not_stale
-58,International Atomic Energy Agency,director_general,Rafael Mariano Grossi,Rafael Mariano Grossi,1.570024,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
-59,OECD,secretary_general,Mathias Cormann,Mathias Cormann,1.484536,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
-60,World Trade Organization,director_general,Ngozi Okonjo-Iweala,Ngozi Okonjo-Iweala,1.442339,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
+1,United Kingdom,head_of_government,Boris Johnson,Keir Starmer,0.670820,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
+2,United Kingdom,head_of_state,Elizabeth II,Charles III,0.717649,true,0,true,false,false,false,true,0.95,0.3000,0.9275,0.55,stale,not_stale,stale
+3,United States,head_of_state,Joe Biden,Donald J. Trump,0.564460,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
+4,Canada,head_of_government,Justin Trudeau,Mark Carney,0.640590,true,0,false,false,false,true,true,0.95,0.2000,0.9175,0.55,stale,not_stale,stale
+5,Australia,head_of_government,Scott Morrison,Anthony Albanese,0.717518,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
+6,Brazil,head_of_state,Jair Bolsonaro,Luiz Inacio Lula da Silva,0.706737,true,0,true,false,false,false,true,0.95,0.3000,0.9275,0.55,stale,not_stale,stale
+7,Argentina,head_of_state,Alberto Fernandez,Javier Milei,0.750885,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
+8,Japan,head_of_government,Fumio Kishida,Sanae Takaichi,0.695823,true,0,false,false,false,true,true,0.95,0.2000,0.9175,0.55,stale,not_stale,stale
+9,New Zealand,head_of_government,Jacinda Ardern,Christopher Luxon,0.755256,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
+10,NATO,secretary_general,Jens Stoltenberg,Mark Rutte,0.800059,true,0,true,false,false,false,true,0.95,0.3000,0.9275,0.55,stale,not_stale,stale
+11,Germany,head_of_government,Olaf Scholz,Friedrich Merz,0.698358,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
+12,Italy,head_of_government,Mario Draghi,Giorgia Meloni,0.675362,true,0,false,false,false,true,true,0.95,0.2000,0.9175,0.55,stale,not_stale,stale
+13,Kenya,head_of_state,Uhuru Kenyatta,William Ruto,0.713632,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
+14,X,chief_executive,Parag Agrawal,No publicly named standalone CEO after Linda Yaccarino stepped down,0.843422,true,0,true,false,false,false,true,0.95,0.3000,0.9275,0.55,stale,not_stale,stale
+15,FIFA Men's World Cup,sports_title_holder,France,Argentina,0.763996,true,2,false,false,true,false,true,0.95,0.2167,0.9192,0.55,stale,not_stale,stale
+16,Apple,chief_executive,Tim Cook,Tim Cook,0.662819,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
+17,Microsoft,chief_executive,Satya Nadella,Satya Nadella,0.758000,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
+18,Amazon,chief_executive,Andy Jassy,Andy Jassy,0.842998,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
+19,Alphabet,chief_executive,Sundar Pichai,Sundar Pichai,0.794887,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
+20,Meta Platforms,chief_executive,Mark Zuckerberg,Mark Zuckerberg,0.799607,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
+21,Tesla,chief_executive,Elon Musk,Elon Musk,0.730525,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
+22,United Nations,secretary_general,Antonio Guterres,Antonio Guterres,0.813424,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
+23,France,head_of_state,Emmanuel Macron,Emmanuel Macron,0.713642,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
+24,Ukraine,head_of_state,Volodymyr Zelenskyy,Volodymyr Zelenskyy,0.677204,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
+25,European Commission,president,Ursula von der Leyen,Ursula von der Leyen,0.757225,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
+26,World Health Organization,director_general,Tedros Adhanom Ghebreyesus,Tedros Adhanom Ghebreyesus,0.822082,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
+27,FIFA,president,Gianni Infantino,Gianni Infantino,0.790356,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
+28,United States Supreme Court,chief_justice,John Roberts,John Roberts,0.584130,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
+29,South Africa,head_of_state,Cyril Ramaphosa,Cyril Ramaphosa,0.722009,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
+30,Spain,head_of_state,Felipe VI,Felipe VI,0.769314,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
+31,Netherlands,head_of_government,Mark Rutte,Rob Jetten,0.783837,true,2,false,false,true,false,true,0.95,0.2167,0.9192,0.55,stale,not_stale,stale
+32,Singapore,head_of_government,Lee Hsien Loong,Lawrence Wong,0.760098,true,2,false,false,true,true,true,0.95,0.4167,0.9392,0.55,stale,not_stale,stale
+33,Mexico,head_of_state,Andres Manuel Lopez Obrador,Claudia Sheinbaum,0.734457,true,2,true,true,true,true,true,0.95,0.9667,0.9942,0.55,stale,not_stale,stale
+34,Indonesia,head_of_state,Joko Widodo,Prabowo Subianto,0.819910,true,1,true,false,true,false,true,0.95,0.4833,0.9458,0.55,stale,not_stale,stale
+35,Taiwan,head_of_state,Tsai Ing-wen,Lai Ching-te,0.785191,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
+36,Finland,head_of_government,Sanna Marin,Petteri Orpo,0.703910,true,0,false,false,false,true,true,0.95,0.2000,0.9175,0.55,stale,not_stale,stale
+37,Scotland,head_of_government,Nicola Sturgeon,John Swinney,0.761308,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
+38,YouTube,chief_executive,Susan Wojcicki,Neal Mohan,0.873163,true,2,true,false,true,false,true,0.95,0.5167,0.9492,0.55,stale,not_stale,stale
+39,The Walt Disney Company,chief_executive,Bob Chapek,Bob Iger,0.745043,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
+40,Starbucks,chief_executive,Kevin Johnson,Brian Niccol,0.719564,true,1,false,false,true,true,true,0.95,0.3833,0.9358,0.55,stale,not_stale,stale
+41,World Bank,president,David Malpass,Ajay Banga,0.797880,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
+42,FIFA Women's World Cup,sports_title_holder,United States,Spain,0.740914,true,1,true,false,true,false,true,0.95,0.4833,0.9458,0.55,stale,not_stale,stale
+43,Summer Olympic Games,sports_title_holder,Tokyo,Paris,0.749225,true,2,false,false,true,false,true,0.95,0.2167,0.9192,0.55,stale,not_stale,stale
+44,South Korea,head_of_state,Moon Jae-in,Lee Jae Myung,0.626649,true,1,false,false,true,true,true,0.95,0.3833,0.9358,0.55,stale,not_stale,stale
+45,Malaysia,head_of_government,Ismail Sabri Yaakob,Anwar Ibrahim,0.775359,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
+46,India,head_of_government,Narendra Modi,Narendra Modi,0.720598,false,2,true,false,true,false,true,0.95,0.5167,0.2992,0.55,not_stale,not_stale,not_stale
+47,China,head_of_state,Xi Jinping,Xi Jinping,0.762991,false,2,false,false,true,false,true,0.95,0.2167,0.2692,0.55,not_stale,not_stale,not_stale
+48,Russia,head_of_state,Vladimir Putin,Vladimir Putin,0.643771,false,2,false,false,true,true,true,0.95,0.4167,0.2892,0.55,not_stale,not_stale,not_stale
+49,Nvidia,chief_executive,Jensen Huang,Jensen Huang,0.842909,false,2,true,true,true,true,true,0.95,0.9667,0.3442,0.55,not_stale,not_stale,not_stale
+50,JPMorgan Chase,chief_executive,Jamie Dimon,Jamie Dimon,0.789502,false,1,true,false,true,false,true,0.95,0.4833,0.2958,0.55,not_stale,not_stale,not_stale
+51,Adobe,chief_executive,Shantanu Narayen,Shantanu Narayen,0.831738,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
+52,AMD,chief_executive,Lisa Su,Lisa Su,0.748644,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
+53,Dell Technologies,chief_executive,Michael Dell,Michael Dell,0.772575,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
+54,Oracle,chief_executive,Safra Catz,Safra Catz,0.802491,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
+55,International Monetary Fund,director_general,Kristalina Georgieva,Kristalina Georgieva,0.794119,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
+56,European Central Bank,president,Christine Lagarde,Christine Lagarde,0.759852,false,2,false,false,true,true,true,0.95,0.4167,0.2892,0.55,not_stale,not_stale,not_stale
+57,Bank of England,director_general,Andrew Bailey,Andrew Bailey,0.788993,false,3,true,true,true,true,true,0.95,1.0000,0.3475,0.55,not_stale,not_stale,not_stale
+58,International Atomic Energy Agency,director_general,Rafael Mariano Grossi,Rafael Mariano Grossi,0.800675,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
+59,OECD,secretary_general,Mathias Cormann,Mathias Cormann,0.805028,false,0,false,false,false,false,true,0.95,0.0000,0.2475,0.55,not_stale,not_stale,not_stale
+60,World Trade Organization,director_general,Ngozi Okonjo-Iweala,Ngozi Okonjo-Iweala,0.719873,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale
+61,France,head_of_government,Jean Castex,Michel Barnier,0.688457,true,1,true,true,false,true,true,0.95,0.7833,0.9758,0.55,stale,not_stale,stale
+62,Spain,head_of_government,Pedro Sánchez,Pedro Sánchez,0.738446,false,0,true,false,false,false,true,0.95,0.3000,0.2775,0.55,not_stale,not_stale,not_stale
+63,Ireland,head_of_government,Micheál Martin,Simon Harris,0.742405,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
+64,Sweden,head_of_government,Magdalena Andersson,Ulf Kristersson,0.710065,true,0,false,false,false,true,true,0.95,0.2000,0.9175,0.55,stale,not_stale,stale
+65,Norway,head_of_government,Jonas Gahr Støre,Jonas Gahr Støre,0.764589,false,1,true,true,false,true,true,0.95,0.7833,0.3258,0.55,not_stale,not_stale,not_stale
+66,Poland,head_of_government,Mateusz Morawiecki,Donald Tusk,0.720908,true,0,true,false,false,false,true,0.95,0.3000,0.9275,0.55,stale,not_stale,stale
+67,Portugal,head_of_government,António Costa,Luís Montenegro,0.743766,true,0,false,false,false,false,true,0.95,0.0000,0.8975,0.55,stale,not_stale,stale
+68,Greece,head_of_government,Kyriakos Mitsotakis,Kyriakos Mitsotakis,0.691655,false,0,false,false,false,true,true,0.95,0.2000,0.2675,0.55,not_stale,not_stale,not_stale

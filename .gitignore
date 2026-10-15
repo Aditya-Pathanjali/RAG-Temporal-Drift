@@ -1,0 +1,35 @@
+# Environment variables and secrets
+.env
+.env.local
+*.env
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Large binaries and indexes
+*.index
+*.npy
+
+# Scratch and development experiments
+scratch/
+
+# Academic course submissions & reports (local only)
+reports/
+
+# Helper report generator scripts (local only)
+scripts/generate_distinction_proposal.py
+scripts/generate_part9_report.py

@@ -1,14 +1,28 @@
 from __future__ import annotations
 
 import csv
-import math
+import json
 import re
-from collections import Counter
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from pathlib import Path
+import numpy as np
+from sentence_transformers import SentenceTransformer
 
 
-TOKEN_RE = re.compile(r"[a-z0-9]+")
+MODEL_NAME = "all-MiniLM-L6-v2"
+ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = ROOT / "data"
+CORPUS_EMBEDDINGS_PATH = DATA_DIR / "corpus_embeddings.npy"
+CORPUS_DOCS_PATH = DATA_DIR / "corpus_documents.json"
+
+_EMBEDDING_MODEL: SentenceTransformer | None = None
+
+
+def get_embedding_model() -> SentenceTransformer:
+    global _EMBEDDING_MODEL
+    if _EMBEDDING_MODEL is None:
+        _EMBEDDING_MODEL = SentenceTransformer(MODEL_NAME)
+    return _EMBEDDING_MODEL
 
 
 @dataclass(frozen=True)
@@ -18,10 +32,6 @@ class Document:
     relation: str
     question: str
     text: str
-
-
-def tokenise(text: str) -> list[str]:
-    return TOKEN_RE.findall(text.casefold())
 
 
 def build_pilot_corpus(rows: list[dict[str, str]]) -> list[Document]:
@@ -62,40 +72,50 @@ def build_pilot_corpus(rows: list[dict[str, str]]) -> list[Document]:
     return documents
 
 
-class TfidfRetriever:
+def get_or_build_corpus_embeddings(
+    documents: list[Document],
+    embeddings_path: Path = CORPUS_EMBEDDINGS_PATH,
+    docs_path: Path = CORPUS_DOCS_PATH,
+) -> tuple[list[Document], np.ndarray]:
+    """
+    Build the index once from the frozen corpus and persist to disk.
+    Loads from disk if already cached to avoid re-embedding on every run.
+    """
+    if embeddings_path.exists() and docs_path.exists():
+        with docs_path.open("r", encoding="utf-8") as f:
+            docs_data = json.load(f)
+        cached_docs = [Document(**item) for item in docs_data]
+        if len(cached_docs) == len(documents):
+            embeddings = np.load(embeddings_path)
+            return cached_docs, embeddings
+
+    model = get_embedding_model()
+    texts = [doc.text for doc in documents]
+    embeddings = model.encode(texts, convert_to_numpy=True, normalize_embeddings=True)
+
+    embeddings_path.parent.mkdir(parents=True, exist_ok=True)
+    np.save(embeddings_path, embeddings)
+    with docs_path.open("w", encoding="utf-8") as f:
+        json.dump([asdict(doc) for doc in documents], f, indent=2)
+
+    return documents, embeddings
+
+
+def embed_query(query: str) -> np.ndarray:
+    model = get_embedding_model()
+    return model.encode([query], convert_to_numpy=True, normalize_embeddings=True)[0]
+
+
+class EmbeddingRetriever:
     def __init__(self, documents: list[Document]) -> None:
-        self.documents = documents
-        self.doc_tokens = [tokenise(document.text) for document in documents]
-        self.doc_freq: Counter[str] = Counter()
-        for tokens in self.doc_tokens:
-            self.doc_freq.update(set(tokens))
-        self.doc_vectors = [self._vectorise(tokens) for tokens in self.doc_tokens]
-
-    def _idf(self, token: str) -> float:
-        return math.log((1 + len(self.documents)) / (1 + self.doc_freq.get(token, 0))) + 1
-
-    def _vectorise(self, tokens: list[str]) -> dict[str, float]:
-        counts = Counter(tokens)
-        total = sum(counts.values()) or 1
-        return {token: (count / total) * self._idf(token) for token, count in counts.items()}
-
-    @staticmethod
-    def _dot(left: dict[str, float], right: dict[str, float]) -> float:
-        if len(left) > len(right):
-            left, right = right, left
-        return sum(weight * right.get(token, 0.0) for token, weight in left.items())
+        self.documents, self.corpus_embeddings = get_or_build_corpus_embeddings(documents)
 
     def retrieve(self, query: str, top_k: int = 1) -> list[tuple[Document, float]]:
-        query_vector = self._vectorise(tokenise(query))
-        ranked = []
-        normalised_query = normalise_answer(query)
-        for document, document_vector in zip(self.documents, self.doc_vectors):
-            score = self._dot(query_vector, document_vector)
-            if normalise_answer(document.question) == normalised_query:
-                score += 1.0
-            ranked.append((document, score))
-        ranked.sort(key=lambda item: item[1], reverse=True)
-        return ranked[:top_k]
+        query_vector = embed_query(query)
+        # Cosine similarity since embeddings are normalized
+        scores = np.dot(self.corpus_embeddings, query_vector)
+        ranked_indices = np.argsort(scores)[::-1][:top_k]
+        return [(self.documents[idx], float(scores[idx])) for idx in ranked_indices]
 
 
 def extract_answer_from_document(document_text: str) -> str:
@@ -118,7 +138,7 @@ def load_pilot_rows(path: Path) -> list[dict[str, str]]:
 
 
 def run_baseline(rows: list[dict[str, str]]) -> list[dict[str, str]]:
-    retriever = TfidfRetriever(build_pilot_corpus(rows))
+    retriever = EmbeddingRetriever(build_pilot_corpus(rows))
     outputs: list[dict[str, str]] = []
     for row in rows:
         document, score = retriever.retrieve(row["question"], top_k=1)[0]
@@ -151,3 +171,9 @@ def write_csv(path: Path, rows: list[dict[str, str]]) -> None:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
+
+
+if __name__ == "__main__":
+    pilot_rows = load_pilot_rows(DATA_DIR / "pilot_temporal_drift_qa.csv")
+    outputs = run_baseline(pilot_rows)
+    print(f"Computed embeddings-based baseline for {len(outputs)} questions.")

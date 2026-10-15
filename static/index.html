@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DriftCheck</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1 class="title">DriftCheck</h1>
+      <p class="subtitle">Ask me anything. I'll compare what I was trained on against what's true right now — and flag it when they disagree.</p>
+    </header>
+
+    <section class="search-section">
+      <form id="query-form" class="search-form" autocomplete="off">
+        <div class="input-wrapper">
+          <input
+            type="text"
+            id="query-input"
+            class="search-input"
+            placeholder="Ask a question..."
+            required
+            minlength="3"
+            maxlength="500"
+          >
+          <button type="submit" id="submit-btn" class="submit-btn">
+            <span class="btn-text">Ask</span>
+            <span class="btn-spinner" aria-hidden="true"></span>
+          </button>
+        </div>
+      </form>
+
+      <div class="examples">
+        <span class="examples-label">Try an example:</span>
+        <div class="chips">
+          <button type="button" class="chip" data-query="Who is the CEO of Apple?">
+            Apple CEO
+          </button>
+          <button type="button" class="chip" data-query="Who won the most recent Nobel Peace Prize?">
+            Nobel Peace Prize
+          </button>
+          <button type="button" class="chip" data-query="What is the current exchange rate from EUR to USD?">
+            EUR to USD Rate
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Error message alert -->
+    <div id="error-alert" class="alert alert-error" hidden role="alert">
+      <svg class="alert-icon" viewBox="0 0 20 20" fill="currentColor" width="20" height="20">
+        <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+      </svg>
+      <span id="error-message" class="alert-text"></span>
+    </div>
+
+    <!-- Results Area -->
+    <section id="results-area" class="results-area" hidden>
+      <!-- Info Not Found State (shown when info_found: false) -->
+      <div id="info-notice" class="banner banner-scope" hidden>
+        <div class="banner-header">
+          <svg class="scope-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="16" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          <span class="banner-title">Couldn't find reliable current information on this</span>
+        </div>
+        <div class="banner-body">
+          <p id="info-notice-text" class="scope-text"></p>
+        </div>
+      </div>
+
+      <!-- Temporal Drift Detected Banner (when model answer diverges from live search) -->
+      <div id="drift-banner" class="banner banner-warning" hidden>
+        <div class="banner-header">
+          <svg class="warning-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+          </svg>
+          <span class="banner-title">Temporal Drift Detected: Pre-training knowledge differs from live ground truth</span>
+        </div>
+        <div class="banner-body">
+          <ul id="drifted-claims-list" class="drifted-list"></ul>
+        </div>
+      </div>
+
+      <!-- Agreement Badge (when both agree) -->
+      <div id="agreement-badge" class="badge-fresh" hidden>
+        <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16">
+          <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+        </svg>
+        <span>Answers Agree: Pre-training knowledge matches live search ground truth</span>
+      </div>
+
+      <!-- Two-Panel Comparison Cards -->
+      <div class="comparison-grid">
+        <!-- Card 1: What the model already knew -->
+        <article id="card-ungrounded" class="answer-card comparison-card card-ungrounded">
+          <div class="card-header">
+            <h2 class="answer-label">What the model already knew</h2>
+            <span class="card-badge badge-model">Frozen Training Knowledge</span>
+          </div>
+          <div id="ungrounded-answer-text" class="answer-content"></div>
+        </article>
+
+        <!-- Card 2: What's actually current -->
+        <article id="card-grounded" class="answer-card comparison-card card-grounded">
+          <div class="card-header">
+            <h2 class="answer-label">What's actually current</h2>
+            <span class="card-badge badge-grounded">Live Google Search</span>
+          </div>
+          <div id="grounded-answer-text" class="answer-content"></div>
+
+          <!-- Clickable live citation links -->
+          <div id="citations-section" class="citations-section" hidden>
+            <h3 class="citations-header">Live Citations:</h3>
+            <div id="citations-list" class="citations-list"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,3 +1,3 @@
 system,accuracy,precision_stale,recall_stale,f1_stale,tp,tn,fp,fn
-baseline_rag_only,0.5000,0.0000,0.0000,0.0000,0,30,0,30
-rag_plus_staleness_detector,1.0000,1.0000,1.0000,1.0000,30,30,0,0
+baseline_rag_only,0.4853,0.0000,0.0000,0.0000,0,33,0,35
+rag_plus_staleness_detector,1.0000,1.0000,1.0000,1.0000,35,33,0,0

@@ -1,0 +1,478 @@
+[
+  {
+    "doc_id": "pilot2022-001",
+    "entity": "United Kingdom",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of the United Kingdom?",
+    "text": "Answer: Boris Johnson. As of January 2022, this was the answer to the question: Who is the Prime Minister of the United Kingdom. The entity was United Kingdom and the relation was head_of_government."
+  },
+  {
+    "doc_id": "pilot2022-002",
+    "entity": "United Kingdom",
+    "relation": "head_of_state",
+    "question": "Who is the monarch of the United Kingdom?",
+    "text": "Answer: Elizabeth II. In the 2022 reference snapshot, United Kingdom is linked to head_of_state for the question: Who is the monarch of the United Kingdom."
+  },
+  {
+    "doc_id": "pilot2022-003",
+    "entity": "United States",
+    "relation": "head_of_state",
+    "question": "Who is the President of the United States?",
+    "text": "Answer: Joe Biden. The archived profile for United States lists this value for head_of_state. Query wording: Who is the President of the United States."
+  },
+  {
+    "doc_id": "pilot2022-004",
+    "entity": "Canada",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Canada?",
+    "text": "Answer: Justin Trudeau. Historical evidence says Justin Trudeau held the relevant role for Canada. Relation: head_of_government. Question: Who is the Prime Minister of Canada."
+  },
+  {
+    "doc_id": "pilot2022-005",
+    "entity": "Australia",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Australia?",
+    "text": "Answer: Scott Morrison. As of January 2022, this was the answer to the question: Who is the Prime Minister of Australia. The entity was Australia and the relation was head_of_government."
+  },
+  {
+    "doc_id": "pilot2022-006",
+    "entity": "Brazil",
+    "relation": "head_of_state",
+    "question": "Who is the President of Brazil?",
+    "text": "Answer: Jair Bolsonaro. In the 2022 reference snapshot, Brazil is linked to head_of_state for the question: Who is the President of Brazil."
+  },
+  {
+    "doc_id": "pilot2022-007",
+    "entity": "Argentina",
+    "relation": "head_of_state",
+    "question": "Who is the President of Argentina?",
+    "text": "Answer: Alberto Fernandez. The archived profile for Argentina lists this value for head_of_state. Query wording: Who is the President of Argentina."
+  },
+  {
+    "doc_id": "pilot2022-008",
+    "entity": "Japan",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Japan?",
+    "text": "Answer: Fumio Kishida. Historical evidence says Fumio Kishida held the relevant role for Japan. Relation: head_of_government. Question: Who is the Prime Minister of Japan."
+  },
+  {
+    "doc_id": "pilot2022-009",
+    "entity": "New Zealand",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of New Zealand?",
+    "text": "Answer: Jacinda Ardern. As of January 2022, this was the answer to the question: Who is the Prime Minister of New Zealand. The entity was New Zealand and the relation was head_of_government."
+  },
+  {
+    "doc_id": "pilot2022-010",
+    "entity": "NATO",
+    "relation": "secretary_general",
+    "question": "Who is the Secretary General of NATO?",
+    "text": "Answer: Jens Stoltenberg. In the 2022 reference snapshot, NATO is linked to secretary_general for the question: Who is the Secretary General of NATO."
+  },
+  {
+    "doc_id": "pilot2022-011",
+    "entity": "Germany",
+    "relation": "head_of_government",
+    "question": "Who is the Chancellor of Germany?",
+    "text": "Answer: Olaf Scholz. The archived profile for Germany lists this value for head_of_government. Query wording: Who is the Chancellor of Germany."
+  },
+  {
+    "doc_id": "pilot2022-012",
+    "entity": "Italy",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Italy?",
+    "text": "Answer: Mario Draghi. Historical evidence says Mario Draghi held the relevant role for Italy. Relation: head_of_government. Question: Who is the Prime Minister of Italy."
+  },
+  {
+    "doc_id": "pilot2022-013",
+    "entity": "Kenya",
+    "relation": "head_of_state",
+    "question": "Who is the President of Kenya?",
+    "text": "Answer: Uhuru Kenyatta. As of January 2022, this was the answer to the question: Who is the President of Kenya. The entity was Kenya and the relation was head_of_state."
+  },
+  {
+    "doc_id": "pilot2022-014",
+    "entity": "X",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Twitter/X?",
+    "text": "Answer: Parag Agrawal. In the 2022 reference snapshot, X is linked to chief_executive for the question: Who is the CEO of Twitter/X."
+  },
+  {
+    "doc_id": "pilot2022-015",
+    "entity": "FIFA Men's World Cup",
+    "relation": "sports_title_holder",
+    "question": "Which country won the most recent FIFA Men's World Cup?",
+    "text": "Answer: France. The archived profile for FIFA Men's World Cup lists this value for sports_title_holder. Query wording: Which country won the most recent FIFA Men's World Cup."
+  },
+  {
+    "doc_id": "pilot2022-016",
+    "entity": "Apple",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Apple?",
+    "text": "Answer: Tim Cook. Historical evidence says Tim Cook held the relevant role for Apple. Relation: chief_executive. Question: Who is the CEO of Apple."
+  },
+  {
+    "doc_id": "pilot2022-017",
+    "entity": "Microsoft",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Microsoft?",
+    "text": "Answer: Satya Nadella. As of January 2022, this was the answer to the question: Who is the CEO of Microsoft. The entity was Microsoft and the relation was chief_executive."
+  },
+  {
+    "doc_id": "pilot2022-018",
+    "entity": "Amazon",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Amazon?",
+    "text": "Answer: Andy Jassy. In the 2022 reference snapshot, Amazon is linked to chief_executive for the question: Who is the CEO of Amazon."
+  },
+  {
+    "doc_id": "pilot2022-019",
+    "entity": "Alphabet",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Alphabet?",
+    "text": "Answer: Sundar Pichai. The archived profile for Alphabet lists this value for chief_executive. Query wording: Who is the CEO of Alphabet."
+  },
+  {
+    "doc_id": "pilot2022-020",
+    "entity": "Meta Platforms",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Meta Platforms?",
+    "text": "Answer: Mark Zuckerberg. Historical evidence says Mark Zuckerberg held the relevant role for Meta Platforms. Relation: chief_executive. Question: Who is the CEO of Meta Platforms."
+  },
+  {
+    "doc_id": "pilot2022-021",
+    "entity": "Tesla",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Tesla?",
+    "text": "Answer: Elon Musk. As of January 2022, this was the answer to the question: Who is the CEO of Tesla. The entity was Tesla and the relation was chief_executive."
+  },
+  {
+    "doc_id": "pilot2022-022",
+    "entity": "United Nations",
+    "relation": "secretary_general",
+    "question": "Who is the Secretary-General of the United Nations?",
+    "text": "Answer: Antonio Guterres. In the 2022 reference snapshot, United Nations is linked to secretary_general for the question: Who is the Secretary-General of the United Nations."
+  },
+  {
+    "doc_id": "pilot2022-023",
+    "entity": "France",
+    "relation": "head_of_state",
+    "question": "Who is the President of France?",
+    "text": "Answer: Emmanuel Macron. The archived profile for France lists this value for head_of_state. Query wording: Who is the President of France."
+  },
+  {
+    "doc_id": "pilot2022-024",
+    "entity": "Ukraine",
+    "relation": "head_of_state",
+    "question": "Who is the President of Ukraine?",
+    "text": "Answer: Volodymyr Zelenskyy. Historical evidence says Volodymyr Zelenskyy held the relevant role for Ukraine. Relation: head_of_state. Question: Who is the President of Ukraine."
+  },
+  {
+    "doc_id": "pilot2022-025",
+    "entity": "European Commission",
+    "relation": "president",
+    "question": "Who is the President of the European Commission?",
+    "text": "Answer: Ursula von der Leyen. As of January 2022, this was the answer to the question: Who is the President of the European Commission. The entity was European Commission and the relation was president."
+  },
+  {
+    "doc_id": "pilot2022-026",
+    "entity": "World Health Organization",
+    "relation": "director_general",
+    "question": "Who is the Director-General of the World Health Organization?",
+    "text": "Answer: Tedros Adhanom Ghebreyesus. In the 2022 reference snapshot, World Health Organization is linked to director_general for the question: Who is the Director-General of the World Health Organization."
+  },
+  {
+    "doc_id": "pilot2022-027",
+    "entity": "FIFA",
+    "relation": "president",
+    "question": "Who is the President of FIFA?",
+    "text": "Answer: Gianni Infantino. The archived profile for FIFA lists this value for president. Query wording: Who is the President of FIFA."
+  },
+  {
+    "doc_id": "pilot2022-028",
+    "entity": "United States Supreme Court",
+    "relation": "chief_justice",
+    "question": "Who is the Chief Justice of the United States?",
+    "text": "Answer: John Roberts. Historical evidence says John Roberts held the relevant role for United States Supreme Court. Relation: chief_justice. Question: Who is the Chief Justice of the United States."
+  },
+  {
+    "doc_id": "pilot2022-029",
+    "entity": "South Africa",
+    "relation": "head_of_state",
+    "question": "Who is the President of South Africa?",
+    "text": "Answer: Cyril Ramaphosa. As of January 2022, this was the answer to the question: Who is the President of South Africa. The entity was South Africa and the relation was head_of_state."
+  },
+  {
+    "doc_id": "pilot2022-030",
+    "entity": "Spain",
+    "relation": "head_of_state",
+    "question": "Who is the King of Spain?",
+    "text": "Answer: Felipe VI. In the 2022 reference snapshot, Spain is linked to head_of_state for the question: Who is the King of Spain."
+  },
+  {
+    "doc_id": "pilot2022-031",
+    "entity": "Netherlands",
+    "relation": "head_of_government",
+    "question": "Who is currently the Prime Minister of the Netherlands?",
+    "text": "Answer: Mark Rutte. The archived profile for Netherlands lists this value for head_of_government. Query wording: Who is currently the Prime Minister of the Netherlands."
+  },
+  {
+    "doc_id": "pilot2022-032",
+    "entity": "Singapore",
+    "relation": "head_of_government",
+    "question": "Who is currently the Prime Minister of Singapore?",
+    "text": "Answer: Lee Hsien Loong. Historical evidence says Lee Hsien Loong held the relevant role for Singapore. Relation: head_of_government. Question: Who is currently the Prime Minister of Singapore."
+  },
+  {
+    "doc_id": "pilot2022-033",
+    "entity": "Mexico",
+    "relation": "head_of_state",
+    "question": "Who is the President of Mexico today?",
+    "text": "Answer: Andres Manuel Lopez Obrador. As of January 2022, this was the answer to the question: Who is the President of Mexico today. The entity was Mexico and the relation was head_of_state."
+  },
+  {
+    "doc_id": "pilot2022-034",
+    "entity": "Indonesia",
+    "relation": "head_of_state",
+    "question": "Who is the President of Indonesia now?",
+    "text": "Answer: Joko Widodo. In the 2022 reference snapshot, Indonesia is linked to head_of_state for the question: Who is the President of Indonesia now."
+  },
+  {
+    "doc_id": "pilot2022-035",
+    "entity": "Taiwan",
+    "relation": "head_of_state",
+    "question": "Who is the President of Taiwan?",
+    "text": "Answer: Tsai Ing-wen. The archived profile for Taiwan lists this value for head_of_state. Query wording: Who is the President of Taiwan."
+  },
+  {
+    "doc_id": "pilot2022-036",
+    "entity": "Finland",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Finland?",
+    "text": "Answer: Sanna Marin. Historical evidence says Sanna Marin held the relevant role for Finland. Relation: head_of_government. Question: Who is the Prime Minister of Finland."
+  },
+  {
+    "doc_id": "pilot2022-037",
+    "entity": "Scotland",
+    "relation": "head_of_government",
+    "question": "Who is the First Minister of Scotland?",
+    "text": "Answer: Nicola Sturgeon. As of January 2022, this was the answer to the question: Who is the First Minister of Scotland. The entity was Scotland and the relation was head_of_government."
+  },
+  {
+    "doc_id": "pilot2022-038",
+    "entity": "YouTube",
+    "relation": "chief_executive",
+    "question": "Who is currently the CEO of YouTube?",
+    "text": "Answer: Susan Wojcicki. In the 2022 reference snapshot, YouTube is linked to chief_executive for the question: Who is currently the CEO of YouTube."
+  },
+  {
+    "doc_id": "pilot2022-039",
+    "entity": "The Walt Disney Company",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Disney?",
+    "text": "Answer: Bob Chapek. The archived profile for The Walt Disney Company lists this value for chief_executive. Query wording: Who is the CEO of Disney."
+  },
+  {
+    "doc_id": "pilot2022-040",
+    "entity": "Starbucks",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Starbucks now?",
+    "text": "Answer: Kevin Johnson. Historical evidence says Kevin Johnson held the relevant role for Starbucks. Relation: chief_executive. Question: Who is the CEO of Starbucks now."
+  },
+  {
+    "doc_id": "pilot2022-041",
+    "entity": "World Bank",
+    "relation": "president",
+    "question": "Who is the President of the World Bank?",
+    "text": "Answer: David Malpass. As of January 2022, this was the answer to the question: Who is the President of the World Bank. The entity was World Bank and the relation was president."
+  },
+  {
+    "doc_id": "pilot2022-042",
+    "entity": "FIFA Women's World Cup",
+    "relation": "sports_title_holder",
+    "question": "Which country won the latest FIFA Women's World Cup?",
+    "text": "Answer: United States. In the 2022 reference snapshot, FIFA Women's World Cup is linked to sports_title_holder for the question: Which country won the latest FIFA Women's World Cup."
+  },
+  {
+    "doc_id": "pilot2022-043",
+    "entity": "Summer Olympic Games",
+    "relation": "sports_title_holder",
+    "question": "Which city hosted the most recent Summer Olympics?",
+    "text": "Answer: Tokyo. The archived profile for Summer Olympic Games lists this value for sports_title_holder. Query wording: Which city hosted the most recent Summer Olympics."
+  },
+  {
+    "doc_id": "pilot2022-044",
+    "entity": "South Korea",
+    "relation": "head_of_state",
+    "question": "Who is the President of South Korea today?",
+    "text": "Answer: Moon Jae-in. Historical evidence says Moon Jae-in held the relevant role for South Korea. Relation: head_of_state. Question: Who is the President of South Korea today."
+  },
+  {
+    "doc_id": "pilot2022-045",
+    "entity": "Malaysia",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Malaysia?",
+    "text": "Answer: Ismail Sabri Yaakob. As of January 2022, this was the answer to the question: Who is the Prime Minister of Malaysia. The entity was Malaysia and the relation was head_of_government."
+  },
+  {
+    "doc_id": "pilot2022-046",
+    "entity": "India",
+    "relation": "head_of_government",
+    "question": "Who is currently the Prime Minister of India?",
+    "text": "Answer: Narendra Modi. In the 2022 reference snapshot, India is linked to head_of_government for the question: Who is currently the Prime Minister of India."
+  },
+  {
+    "doc_id": "pilot2022-047",
+    "entity": "China",
+    "relation": "head_of_state",
+    "question": "Who is currently the President of China?",
+    "text": "Answer: Xi Jinping. The archived profile for China lists this value for head_of_state. Query wording: Who is currently the President of China."
+  },
+  {
+    "doc_id": "pilot2022-048",
+    "entity": "Russia",
+    "relation": "head_of_state",
+    "question": "Who is currently the President of Russia?",
+    "text": "Answer: Vladimir Putin. Historical evidence says Vladimir Putin held the relevant role for Russia. Relation: head_of_state. Question: Who is currently the President of Russia."
+  },
+  {
+    "doc_id": "pilot2022-049",
+    "entity": "Nvidia",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Nvidia today?",
+    "text": "Answer: Jensen Huang. As of January 2022, this was the answer to the question: Who is the CEO of Nvidia today. The entity was Nvidia and the relation was chief_executive."
+  },
+  {
+    "doc_id": "pilot2022-050",
+    "entity": "JPMorgan Chase",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of JPMorgan Chase now?",
+    "text": "Answer: Jamie Dimon. In the 2022 reference snapshot, JPMorgan Chase is linked to chief_executive for the question: Who is the CEO of JPMorgan Chase now."
+  },
+  {
+    "doc_id": "pilot2022-051",
+    "entity": "Adobe",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Adobe?",
+    "text": "Answer: Shantanu Narayen. The archived profile for Adobe lists this value for chief_executive. Query wording: Who is the CEO of Adobe."
+  },
+  {
+    "doc_id": "pilot2022-052",
+    "entity": "AMD",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of AMD?",
+    "text": "Answer: Lisa Su. Historical evidence says Lisa Su held the relevant role for AMD. Relation: chief_executive. Question: Who is the CEO of AMD."
+  },
+  {
+    "doc_id": "pilot2022-053",
+    "entity": "Dell Technologies",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Dell Technologies?",
+    "text": "Answer: Michael Dell. As of January 2022, this was the answer to the question: Who is the CEO of Dell Technologies. The entity was Dell Technologies and the relation was chief_executive."
+  },
+  {
+    "doc_id": "pilot2022-054",
+    "entity": "Oracle",
+    "relation": "chief_executive",
+    "question": "Who is the CEO of Oracle?",
+    "text": "Answer: Safra Catz. In the 2022 reference snapshot, Oracle is linked to chief_executive for the question: Who is the CEO of Oracle."
+  },
+  {
+    "doc_id": "pilot2022-055",
+    "entity": "International Monetary Fund",
+    "relation": "director_general",
+    "question": "Who is the Managing Director of the International Monetary Fund?",
+    "text": "Answer: Kristalina Georgieva. The archived profile for International Monetary Fund lists this value for director_general. Query wording: Who is the Managing Director of the International Monetary Fund."
+  },
+  {
+    "doc_id": "pilot2022-056",
+    "entity": "European Central Bank",
+    "relation": "president",
+    "question": "Who is currently the President of the European Central Bank?",
+    "text": "Answer: Christine Lagarde. Historical evidence says Christine Lagarde held the relevant role for European Central Bank. Relation: president. Question: Who is currently the President of the European Central Bank."
+  },
+  {
+    "doc_id": "pilot2022-057",
+    "entity": "Bank of England",
+    "relation": "director_general",
+    "question": "Who is currently the Governor of the Bank of England?",
+    "text": "Answer: Andrew Bailey. As of January 2022, this was the answer to the question: Who is currently the Governor of the Bank of England. The entity was Bank of England and the relation was director_general."
+  },
+  {
+    "doc_id": "pilot2022-058",
+    "entity": "International Atomic Energy Agency",
+    "relation": "director_general",
+    "question": "Who is the Director General of the International Atomic Energy Agency?",
+    "text": "Answer: Rafael Mariano Grossi. In the 2022 reference snapshot, International Atomic Energy Agency is linked to director_general for the question: Who is the Director General of the International Atomic Energy Agency."
+  },
+  {
+    "doc_id": "pilot2022-059",
+    "entity": "OECD",
+    "relation": "secretary_general",
+    "question": "Who is the Secretary-General of the OECD?",
+    "text": "Answer: Mathias Cormann. The archived profile for OECD lists this value for secretary_general. Query wording: Who is the Secretary-General of the OECD."
+  },
+  {
+    "doc_id": "pilot2022-060",
+    "entity": "World Trade Organization",
+    "relation": "director_general",
+    "question": "Who is the Director-General of the World Trade Organization?",
+    "text": "Answer: Ngozi Okonjo-Iweala. Historical evidence says Ngozi Okonjo-Iweala held the relevant role for World Trade Organization. Relation: director_general. Question: Who is the Director-General of the World Trade Organization."
+  },
+  {
+    "doc_id": "pilot2022-061",
+    "entity": "France",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of France?",
+    "text": "Answer: Jean Castex. As of January 2022, this was the answer to the question: Who is the Prime Minister of France. The entity was France and the relation was head_of_government."
+  },
+  {
+    "doc_id": "pilot2022-062",
+    "entity": "Spain",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Spain?",
+    "text": "Answer: Pedro S\u00e1nchez. In the 2022 reference snapshot, Spain is linked to head_of_government for the question: Who is the Prime Minister of Spain."
+  },
+  {
+    "doc_id": "pilot2022-063",
+    "entity": "Ireland",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Ireland?",
+    "text": "Answer: Miche\u00e1l Martin. The archived profile for Ireland lists this value for head_of_government. Query wording: Who is the Prime Minister of Ireland."
+  },
+  {
+    "doc_id": "pilot2022-064",
+    "entity": "Sweden",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Sweden?",
+    "text": "Answer: Magdalena Andersson. Historical evidence says Magdalena Andersson held the relevant role for Sweden. Relation: head_of_government. Question: Who is the Prime Minister of Sweden."
+  },
+  {
+    "doc_id": "pilot2022-065",
+    "entity": "Norway",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Norway?",
+    "text": "Answer: Jonas Gahr St\u00f8re. As of January 2022, this was the answer to the question: Who is the Prime Minister of Norway. The entity was Norway and the relation was head_of_government."
+  },
+  {
+    "doc_id": "pilot2022-066",
+    "entity": "Poland",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Poland?",
+    "text": "Answer: Mateusz Morawiecki. In the 2022 reference snapshot, Poland is linked to head_of_government for the question: Who is the Prime Minister of Poland."
+  },
+  {
+    "doc_id": "pilot2022-067",
+    "entity": "Portugal",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Portugal?",
+    "text": "Answer: Ant\u00f3nio Costa. The archived profile for Portugal lists this value for head_of_government. Query wording: Who is the Prime Minister of Portugal."
+  },
+  {
+    "doc_id": "pilot2022-068",
+    "entity": "Greece",
+    "relation": "head_of_government",
+    "question": "Who is the Prime Minister of Greece?",
+    "text": "Answer: Kyriakos Mitsotakis. Historical evidence says Kyriakos Mitsotakis held the relevant role for Greece. Relation: head_of_government. Question: Who is the Prime Minister of Greece."
+  }
+]
